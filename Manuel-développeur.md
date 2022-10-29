@@ -54,3 +54,8 @@ Il s'agit d'une table dans la base de données mais elle n'est pas représentée
 
 ### Classes de migration
 Chaque table est générée grâce au principe de migration de Laravel. Ces migrations permettent de générer les tables de la base de données ainsi que de les préremplir. Elle peut également les détruire ou les modifier. Une table correspond à un modèle. Les seeders permettent de rapidement peupler les tables de la base de données.
+
+# Remarques
+Pour l'instant, les factories pour les seeder ne fonctionnent pas. Pour l'instant il faut exécuter la commande :
+> php artisan db:seed --class=classSeeder
+classSeeder étant le nom de la classe, il faut donc en faire un par table
