@@ -58,8 +58,8 @@ Cette classe a un id comme clé primaire, elle possède également un prénom, u
 ### Table intermédiaire
 Il s'agit d'une table dans la base de données mais elle n'est pas représentée par une classe car Laravel comprend que lors d'une relation plusieurs à plusieurs (Shopcarts et Items), une table intermédiaire est requise. Il est alors possible d'attacher un item à un shopcart ainsi que de le détacher. Ce qui crée automatiquement le champ dans la base de données.
 
-### Classes de migration
+## Classes de migration
 Chaque table est générée grâce au principe de migration de Laravel. Ces migrations permettent de générer les tables de la base de données ainsi que de les préremplir. Elle peut également les détruire ou les modifier. Une table correspond à un modèle. Les seeders permettent de rapidement peupler les tables de la base de données.
 
-### Classes de ressources
+## Classes de ressources
 Ces classes permettent d'avoir une "interface" entre les modèles Eloquent et les réponses JSON.
