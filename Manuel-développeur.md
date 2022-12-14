@@ -2,13 +2,13 @@
 
 
 # Backend
-## Contrôleurs
-Classes qui relient les modèles et les vues.
-
-### Routes
+## Routes
 Des routes sont mises en place afin de pouvoir accéder facilement à une des fonctions d'un contrôleur. Elles représentes les routes de l'api qui pourront être appelées par le frontend.
 
 Il suffit d'accéder à l'URL affiché '/api/...' pour appeler la fonction souhaitée. Chacune de ces fonctions demande des paramètres différents dans le corps de la requête envoyée et renvoie un JSON avec le retour nécessaire. Il est nécessaire de se connecter pour pouvoir accéder aux autres pages.
+
+## Contrôleurs
+Classes qui relient les modèles et les vues.
 
 ### Classe "Controller"
 Fichier généré par défaut par Laravel, tous les autres contrôleurs vont hériter de cette classe.
